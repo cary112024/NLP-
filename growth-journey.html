@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的成長歷程（個案可視覺化紀錄）｜澄語學苑 · LUMINA NLP</title>
+  <meta name="description" content="專為 NLP 個案引導者設計的可視覺化成長歷程紀錄空間：追蹤每次個案狀態轉變折線圖、NLP 技巧運用光譜與完整時間軸反思筆記。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="澄語學苑 LUMINA NLP 首頁">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="8" />
+            <path d="M12 4a8 8 0 0 1 0 16" stroke-dasharray="2 3" />
+            <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">澄語學苑</span>
+          <span class="brand-logo__sub">LUMINA NLP</span>
+        </span>
+      </a>
+
+      <nav aria-label="主導覽列">
+        <ul class="nav-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html">課程介紹</a></li>
+          <li><a href="my-courses.html">我的課程</a></li>
+          <li><a href="growth-journey.html" class="is-active" aria-current="page">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-label="開啟行動版選單" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="行動版主導覽">
+      <div>
+        <div class="mobile-drawer__top">
+          <span class="brand-logo__name">澄語學苑 · LUMINA</span>
+          <button type="button" class="modal__close" id="drawer-close-btn" aria-label="關閉選單">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html">課程介紹</a></li>
+          <li><a href="my-courses.html">我的課程</a></li>
+          <li><a href="growth-journey.html" class="is-active">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </div>
+      <a href="contact.html" class="btn btn--primary" style="width:100%;">預約一對一諮詢</a>
+    </aside>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <span class="eyebrow">Growth Journey · Visual Case Log</span>
+          <h1 class="display-title">我的成長歷程：個案視覺化紀錄</h1>
+        </div>
+        <div class="page-hero__aside">
+          <div class="btn-group">
+            <button type="button" class="btn btn--ochre" id="open-new-case-btn">＋ 新增個案紀錄</button>
+            <button type="button" class="btn btn--outline btn--sm" id="export-cases-btn">匯出備份</button>
+            <label for="import-cases-input" class="btn btn--outline btn--sm" style="cursor:pointer;">匯入還原</label>
+            <input type="file" id="import-cases-input" accept="application/json" style="display:none;" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Summary Metrics -->
+        <div class="kpi-strip">
+          <div class="kpi-card">
+            <div class="kpi-card__label">累計個案次數</div>
+            <div class="kpi-card__value" id="kpi-total-cases">0 次</div>
+            <div class="kpi-card__sub">匿名編號保存於本機裝置</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">累計引導時數</div>
+            <div class="kpi-card__value" id="kpi-total-hours">0.0 小時</div>
+            <div class="kpi-card__sub">每一分鐘都是深度的累積</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">平均狀態提升幅度</div>
+            <div class="kpi-card__value" id="kpi-avg-shift">+0.0 分</div>
+            <div class="kpi-card__sub">會談前後主觀清晰度變化</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">最常運用技巧</div>
+            <div class="kpi-card__value" id="kpi-top-tech" style="font-size:1.55rem;">—</div>
+            <div class="kpi-card__sub">自動統計自所有個案紀錄</div>
+          </div>
+        </div>
+
+        <!-- Interactive SVG Data Visualizations -->
+        <div class="charts-grid">
+          <section class="chart-panel" aria-labelledby="trend-chart-heading">
+            <div class="chart-panel__header">
+              <div>
+                <h2 class="chart-panel__title" id="trend-chart-heading">個案轉化與引導者自信度趨勢</h2>
+                <p class="chart-panel__desc">呈現歷次個案在會談前後的狀態變化（滿分 10 分）與您的引導穩定度</p>
+              </div>
+              <div class="chart-legend" aria-label="圖表圖例">
+                <span class="chart-legend__item"><span class="chart-legend__dot" style="background:#2D4F43;"></span>會談後狀態</span>
+                <span class="chart-legend__item"><span class="chart-legend__dot" style="background:#9AA39E;"></span>會談前狀態</span>
+                <span class="chart-legend__item"><span class="chart-legend__dot" style="background:#B86B43;"></span>引導者自信</span>
+              </div>
+            </div>
+            <div class="svg-chart-wrap" id="trend-chart-wrap"></div>
+          </section>
+
+          <section class="chart-panel" aria-labelledby="tech-chart-heading">
+            <div class="chart-panel__header">
+              <div>
+                <h2 class="chart-panel__title" id="tech-chart-heading">NLP 技巧運用光譜</h2>
+                <p class="chart-panel__desc">統計各類 NLP 核心工具在真實個案中的實踐頻率</p>
+              </div>
+            </div>
+            <div class="svg-chart-wrap" id="tech-chart-wrap" style="align-items:flex-start;"></div>
+          </section>
+        </div>
+
+        <!-- Case Timeline Filter & Records -->
+        <div class="case-toolbar">
+          <div>
+            <h2 style="font-size:1.6rem; margin-bottom:4px;">歷次個案視覺化時間軸</h2>
+            <p style="font-size:0.9rem; color:var(--ink-muted);">依主題篩選，或點選各筆卡片即時編輯與回顧自我覺察筆記。</p>
+          </div>
+          <div class="filter-bar" style="margin-bottom:0;" role="tablist" aria-label="個案主題篩選">
+            <button type="button" class="filter-tab is-active" data-case-filter="all">全部紀錄</button>
+            <button type="button" class="filter-tab" data-case-filter="情緒與內在信念">情緒與信念</button>
+            <button type="button" class="filter-tab" data-case-filter="職場壓力與焦慮">職場壓力</button>
+            <button type="button" class="filter-tab" data-case-filter="人際溝通與界線">人際界線</button>
+            <button type="button" class="filter-tab" data-case-filter="職涯方向抉擇">職涯抉擇</button>
+            <button type="button" class="filter-tab" data-case-filter="親密關係對話">親密關係</button>
+          </div>
+        </div>
+
+        <div class="case-timeline" id="case-timeline"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Add / Edit Case Record Modal -->
+  <div class="modal" id="case-form-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="case-modal-title">
+    <div class="modal__backdrop"></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <div>
+          <span class="eyebrow" style="margin-bottom:6px;">Case Session Entry</span>
+          <h2 id="case-modal-title" style="font-size:1.55rem;">新增個案成長紀錄</h2>
+        </div>
+        <button type="button" class="modal__close" data-modal-close aria-label="關閉視窗">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="case-record-form" class="form-grid">
+        <div class="form-field">
+          <label for="case-code" class="form-label">個案匿名代號</label>
+          <input type="text" id="case-code" class="form-input" placeholder="例如：#C-007" required />
+        </div>
+        <div class="form-field">
+          <label for="case-date" class="form-label">會談日期</label>
+          <input type="date" id="case-date" class="form-input" required />
+        </div>
+
+        <div class="form-field">
+          <label for="case-theme" class="form-label">核心議題分類</label>
+          <select id="case-theme" class="form-select">
+            <option value="情緒與內在信念">情緒與內在信念</option>
+            <option value="職場壓力與焦慮">職場壓力與焦慮</option>
+            <option value="人際溝通與界線">人際溝通與界線</option>
+            <option value="職涯方向抉擇">職涯方向抉擇</option>
+            <option value="親密關係對話">親密關係對話</option>
+            <option value="自我探索與目標設定">自我探索與目標設定</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="case-duration" class="form-label">會談時長（分鐘）</label>
+          <input type="number" id="case-duration" class="form-input" min="15" max="240" step="5" value="60" required />
+        </div>
+
+        <div class="form-field form-field--full">
+          <span class="form-label">本次運用的 NLP 技巧（可複選）</span>
+          <div class="chip-group" id="technique-chips"></div>
+        </div>
+
+        <div class="form-field">
+          <label for="case-before" class="form-label">會談前案主狀態（1–10 分）</label>
+          <div class="range-row">
+            <input type="range" id="case-before" min="1" max="10" step="0.5" value="4" />
+            <span class="range-val" id="case-before-val">4</span>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="case-after" class="form-label">會談後案主狀態（1–10 分）</label>
+          <div class="range-row">
+            <input type="range" id="case-after" min="1" max="10" step="0.5" value="8" />
+            <span class="range-val" id="case-after-val">8</span>
+          </div>
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="case-confidence" class="form-label">本次身為引導者的內在穩定與自信度（1–10 分）</label>
+          <div class="range-row">
+            <input type="range" id="case-confidence" min="1" max="10" step="0.5" value="8" />
+            <span class="range-val" id="case-confidence-val">8</span>
+          </div>
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="case-summary" class="form-label">個案突破重點摘要（請保持匿名去識別化）</label>
+          <textarea id="case-summary" class="form-textarea" placeholder="記錄本次案主最關鍵的轉念時刻、非語言狀態變化或新建立的資源…" required></textarea>
+        </div>
+
+        <div class="form-field form-field--full">
+          <label for="case-reflection" class="form-label">我的自我覺察與下次優化筆記</label>
+          <textarea id="case-reflection" class="form-textarea" style="min-height:88px;" placeholder="寫下這次引導中自己做得很好的地方，以及下次想微調的細節…"></textarea>
+        </div>
+
+        <div class="form-field form-field--full" style="display:flex; justify-content:flex-end; gap:12px; margin-top:6px;">
+          <button type="button" class="btn btn--outline" data-modal-close>取消</button>
+          <button type="submit" class="btn btn--primary" id="save-case-submit-btn">儲存個案紀錄</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo__mark" style="background-color:var(--accent-ochre);" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name" style="color:var(--ink-on-dark);">澄語學苑</span>
+              <span class="brand-logo__sub">LUMINA NLP</span>
+            </span>
+          </a>
+          <p>專注於神經語言程式學（NLP）教育、溫柔的個案實務陪伴，以及陪伴每位引導者看見自我蛻變的現代心智空間。</p>
+        </div>
+        <div class="footer-col">
+          <h4>探索學苑</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="brand-story.html">品牌故事</a></li>
+            <li><a href="courses.html">課程介紹</a></li>
+            <li><a href="articles.html">訂閱文章專區</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>學員空間</h4>
+          <ul class="footer-links">
+            <li><a href="my-courses.html">我的課程</a></li>
+            <li><a href="growth-journey.html">我的成長歷程</a></li>
+            <li><a href="contact.html">預約諮詢與聯繫</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>聯繫資訊</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@luminanlp.tw">hello@luminanlp.tw</a></li>
+            <li><a href="contact.html">台北市大安區・預約制工作室</a></li>
+            <li><a href="contact.html">週二至週日 10:00 – 20:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 澄語學苑 LUMINA NLP. All rights reserved.</span>
+        <span>以溫柔與覺察，重新繪製生命的內在地圖。</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/growth-tracker.js"></script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>課程介紹｜澄語學苑 · LUMINA NLP</title>
+  <meta name="description" content="瀏覽澄語學苑完整 NLP 神經語言程式學課程：基礎入門、國際執行師認證班、催眠語言學與個案引導實務督導工作坊。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="澄語學苑 LUMINA NLP 首頁">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="8" />
+            <path d="M12 4a8 8 0 0 1 0 16" stroke-dasharray="2 3" />
+            <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">澄語學苑</span>
+          <span class="brand-logo__sub">LUMINA NLP</span>
+        </span>
+      </a>
+
+      <nav aria-label="主導覽列">
+        <ul class="nav-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html" class="is-active" aria-current="page">課程介紹</a></li>
+          <li><a href="my-courses.html">我的課程</a></li>
+          <li><a href="growth-journey.html">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-label="開啟行動版選單" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="行動版主導覽">
+      <div>
+        <div class="mobile-drawer__top">
+          <span class="brand-logo__name">澄語學苑 · LUMINA</span>
+          <button type="button" class="modal__close" id="drawer-close-btn" aria-label="關閉選單">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html" class="is-active">課程介紹</a></li>
+          <li><a href="my-courses.html">我的課程</a></li>
+          <li><a href="growth-journey.html">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </div>
+      <a href="contact.html" class="btn btn--primary" style="width:100%;">預約一對一諮詢</a>
+    </aside>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <span class="eyebrow">Curriculum</span>
+          <h1 class="display-title">由淺入深的 NLP 系統課程</h1>
+        </div>
+        <div class="page-hero__aside">
+          <p class="lead-text" style="margin-bottom:16px;">
+            每一門課程皆結合理論拆解、兩人演練與真實個案督導。點選「加入我的課程」即可同步至個人學習清單。
+          </p>
+          <a href="my-courses.html" class="btn btn--outline btn--sm">前往查看我的課程 →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Category Filter Tabs -->
+        <div class="filter-bar" role="tablist" aria-label="課程分類篩選">
+          <button type="button" class="filter-tab is-active" data-course-filter="all">全部課程</button>
+          <button type="button" class="filter-tab" data-course-filter="基礎入門">基礎入門</button>
+          <button type="button" class="filter-tab" data-course-filter="國際認證">國際認證</button>
+          <button type="button" class="filter-tab" data-course-filter="個案實務">個案實務</button>
+          <button type="button" class="filter-tab" data-course-filter="深度工作坊">深度工作坊</button>
+        </div>
+
+        <!-- Course Grid -->
+        <div class="grid-2">
+          <!-- Course 1 -->
+          <article class="course-card reveal" data-course-category="國際認證">
+            <div>
+              <div class="course-card__head">
+                <div class="course-card__meta">
+                  <span class="badge">國際認證</span>
+                  <span class="course-card__duration">12 週 · 實體＋線上共學</span>
+                </div>
+                <h2 style="font-size:1.5rem; margin-bottom:8px;">NLP 專業執行師國際認證班</h2>
+                <p style="font-size:0.92rem; color:var(--ink-secondary);">最完整的核心地基，適合助人工作者、領導者與渴望深層自我轉化的學習者。</p>
+              </div>
+              <div class="course-card__body">
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-bottom:8px;">核心學習大綱：</p>
+                <ul class="course-card__list">
+                  <li>深度親和感（Rapport）與感官敏銳度校準</li>
+                  <li>後設模式（Meta Model）精準提問與信念釐清</li>
+                  <li>次感元（Submodalities）情緒轉化與心錨技術</li>
+                  <li>實戰模擬演練與國際認證評核輔導</li>
+                </ul>
+              </div>
+            </div>
+            <div class="course-card__foot">
+              <div>
+                <div style="font-size:0.78rem; color:var(--ink-muted);">早鳥學費</div>
+                <div class="course-price">NT$ 36,800</div>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" data-enroll-course="nlp-practitioner" id="enroll-practitioner">
+                加入我的課程
+              </button>
+            </div>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="course-card reveal" data-course-category="個案實務">
+            <div>
+              <div class="course-card__head">
+                <div class="course-card__meta">
+                  <span class="badge badge--ochre">個案實務</span>
+                  <span class="course-card__duration">6 週 · 小班督導制</span>
+                </div>
+                <h2 style="font-size:1.5rem; margin-bottom:8px;">NLP 個案引導實務與督導工作坊</h2>
+                <p style="font-size:0.92rem; color:var(--ink-secondary);">專為已具備基礎並準備開始接個案的實踐者設計，搭配視覺化成長歷程紀錄實作。</p>
+              </div>
+              <div class="course-card__body">
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-bottom:8px;">核心學習大綱：</p>
+                <ul class="course-card__list">
+                  <li>初次晤談結構、安全界線與倫理守則</li>
+                  <li>時間線療癒（Time Line）與內在衝突整合</li>
+                  <li>真實個案逐字拆解與導師現場即時回饋</li>
+                  <li>建立個人個案追蹤系統與自我覺察習慣</li>
+                </ul>
+              </div>
+            </div>
+            <div class="course-card__foot">
+              <div>
+                <div style="font-size:0.78rem; color:var(--ink-muted);">課程學費</div>
+                <div class="course-price">NT$ 18,500</div>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" data-enroll-course="case-practice-lab" id="enroll-case-lab">
+                加入我的課程
+              </button>
+            </div>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="course-card reveal" data-course-category="深度工作坊">
+            <div>
+              <div class="course-card__head">
+                <div class="course-card__meta">
+                  <span class="badge">深度工作坊</span>
+                  <span class="course-card__duration">4 週 · 週末專題</span>
+                </div>
+                <h2 style="font-size:1.5rem; margin-bottom:8px;">米爾頓模式與高階催眠語言學</h2>
+                <p style="font-size:0.92rem; color:var(--ink-secondary);">探索米爾頓・艾瑞克森的溫柔引導藝術，讓故事、隱喻與語調成為潛意識的橋樑。</p>
+              </div>
+              <div class="course-card__body">
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-bottom:8px;">核心學習大綱：</p>
+                <ul class="course-card__list">
+                  <li>米爾頓模式（Milton Model）藝術化模糊語言</li>
+                  <li>專屬療癒隱喻故事（Metaphor）創作結構</li>
+                  <li>聲調、停頓節奏與放鬆狀態引導練習</li>
+                  <li>溫柔繞過意識防禦的深層提問技術</li>
+                </ul>
+              </div>
+            </div>
+            <div class="course-card__foot">
+              <div>
+                <div style="font-size:0.78rem; color:var(--ink-muted);">課程學費</div>
+                <div class="course-price">NT$ 14,200</div>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" data-enroll-course="hypnotic-language" id="enroll-hypnotic">
+                加入我的課程
+              </button>
+            </div>
+          </article>
+
+          <!-- Course 4 -->
+          <article class="course-card reveal" data-course-category="基礎入門">
+            <div>
+              <div class="course-card__head">
+                <div class="course-card__meta">
+                  <span class="badge badge--neutral">基礎入門</span>
+                  <span class="course-card__duration">4 單元 · 線上隨選影音</span>
+                </div>
+                <h2 style="font-size:1.5rem; margin-bottom:8px;">給現代人的 NLP 覺察入門課</h2>
+                <p style="font-size:0.92rem; color:var(--ink-secondary);">零基礎也能輕鬆上手，將 NLP 思維融入日常情緒安定、職場表達與親密關係對話。</p>
+              </div>
+              <div class="course-card__body">
+                <p style="font-size:0.9rem; color:var(--ink-muted); margin-bottom:8px;">核心學習大綱：</p>
+                <ul class="course-card__list">
+                  <li>看懂溝通誤解背後的視覺、聽覺與體感差異</li>
+                  <li>三分鐘建立隨時可用的日常安定心錨</li>
+                  <li>拆解焦慮內在對話，練習溫柔換框</li>
+                  <li>附贈 21 天自我覺察練習電子手冊</li>
+                </ul>
+              </div>
+            </div>
+            <div class="course-card__foot">
+              <div>
+                <div style="font-size:0.78rem; color:var(--ink-muted);">入門學費</div>
+                <div class="course-price">NT$ 3,600</div>
+              </div>
+              <button type="button" class="btn btn--primary btn--sm" data-enroll-course="nlp-foundations" id="enroll-foundations">
+                加入我的課程
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--sand">
+      <div class="container" style="text-align:center; max-width:740px;">
+        <span class="eyebrow">Personal Guidance</span>
+        <h2 class="section-title">不確定哪一門課最適合現階段的自己？</h2>
+        <p class="lead-text" style="margin-inline:auto; margin-bottom:28px;">
+          我們提供免費 20 分鐘一對一線上學習諮詢，傾聽您目前的目標與困惑，協助規劃最合適的學習步調。
+        </p>
+        <a href="contact.html" class="btn btn--primary">預約免費課程諮詢</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo__mark" style="background-color:var(--accent-ochre);" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name" style="color:var(--ink-on-dark);">澄語學苑</span>
+              <span class="brand-logo__sub">LUMINA NLP</span>
+            </span>
+          </a>
+          <p>專注於神經語言程式學（NLP）教育、溫柔的個案實務陪伴，以及陪伴每位引導者看見自我蛻變的現代心智空間。</p>
+        </div>
+        <div class="footer-col">
+          <h4>探索學苑</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="brand-story.html">品牌故事</a></li>
+            <li><a href="courses.html">課程介紹</a></li>
+            <li><a href="articles.html">訂閱文章專區</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>學員空間</h4>
+          <ul class="footer-links">
+            <li><a href="my-courses.html">我的課程</a></li>
+            <li><a href="growth-journey.html">我的成長歷程</a></li>
+            <li><a href="contact.html">預約諮詢與聯繫</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>聯繫資訊</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@luminanlp.tw">hello@luminanlp.tw</a></li>
+            <li><a href="contact.html">台北市大安區・預約制工作室</a></li>
+            <li><a href="contact.html">週二至週日 10:00 – 20:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 澄語學苑 LUMINA NLP. All rights reserved.</span>
+        <span>以溫柔與覺察，重新繪製生命的內在地圖。</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

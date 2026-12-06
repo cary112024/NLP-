@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="NLP 課程與神經語言路徑視覺圖">
+  <defs>
+    <linearGradient id="canvasBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="100%" stop-color="#E7E1D4"/>
+    </linearGradient>
+    <radialGradient id="sageWash" cx="25%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="#2D4F43" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2D4F43" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ochreWash" cx="78%" cy="68%" r="48%">
+      <stop offset="0%" stop-color="#B86B43" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B86B43" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="paper" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.78" numOctaves="3" stitchTiles="stitch" result="n"/>
+      <feColorMatrix type="saturate" values="0" in="n" result="g"/>
+      <feComponentTransfer in="g">
+        <feFuncA type="linear" slope="0.04"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#canvasBg)"/>
+  <rect width="1200" height="720" fill="url(#sageWash)"/>
+  <rect width="1200" height="720" fill="url(#ochreWash)"/>
+
+  <!-- Three intersecting circles representing Neuro, Linguistic, Programming -->
+  <g fill="none">
+    <circle cx="465" cy="360" r="185" stroke="#2D4F43" stroke-width="1.6" stroke-opacity="0.55"/>
+    <circle cx="600" cy="285" r="185" stroke="#B86B43" stroke-width="1.6" stroke-opacity="0.52"/>
+    <circle cx="735" cy="360" r="185" stroke="#1C2420" stroke-width="1.3" stroke-opacity="0.32"/>
+
+    <circle cx="465" cy="360" r="115" stroke="#2D4F43" stroke-width="1" stroke-opacity="0.22" stroke-dasharray="3 8"/>
+    <circle cx="735" cy="360" r="115" stroke="#B86B43" stroke-width="1" stroke-opacity="0.25" stroke-dasharray="3 8"/>
+  </g>
+
+  <!-- Central harmony highlight -->
+  <circle cx="600" cy="346" r="46" fill="#2D4F43" fill-opacity="0.14"/>
+  <circle cx="600" cy="346" r="12" fill="#B86B43"/>
+
+  <!-- Delicate trajectory arcs -->
+  <path d="M 80 510 C 310 390, 500 540, 760 320 C 920 185, 1060 230, 1140 190"
+        fill="none" stroke="#2D4F43" stroke-width="1.5" stroke-opacity="0.45"/>
+  <path d="M 80 550 C 340 440, 540 570, 795 365 C 940 245, 1065 280, 1140 250"
+        fill="none" stroke="#B86B43" stroke-width="1.2" stroke-opacity="0.4"/>
+
+  <rect x="34" y="34" width="1132" height="652" fill="none" stroke="#1C2420" stroke-opacity="0.09"/>
+  <rect width="1200" height="720" filter="url(#paper)"/>
+</svg>

@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>澄語學苑 · LUMINA NLP｜神經語言程式學・個案實務與內在轉化</title>
+  <meta name="description" content="澄語學苑 LUMINA NLP 結合神經語言程式學（NLP）系統課程、可視覺化個案成長歷程紀錄與深度專欄，陪伴您在語言與潛意識之間，看見更清晰的自己。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- ======================================================================
+       Site Header & Navigation
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="澄語學苑 LUMINA NLP 首頁">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="8" />
+            <path d="M12 4a8 8 0 0 1 0 16" stroke-dasharray="2 3" />
+            <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">澄語學苑</span>
+          <span class="brand-logo__sub">LUMINA NLP</span>
+        </span>
+      </a>
+
+      <nav aria-label="主導覽列">
+        <ul class="nav-links">
+          <li><a href="index.html" class="is-active" aria-current="page">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html">課程介紹</a></li>
+          <li><a href="my-courses.html">我的課程</a></li>
+          <li><a href="growth-journey.html">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-label="開啟行動版選單" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="行動版主導覽">
+      <div>
+        <div class="mobile-drawer__top">
+          <span class="brand-logo__name">澄語學苑 · LUMINA</span>
+          <button type="button" class="modal__close" id="drawer-close-btn" aria-label="關閉選單">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="is-active">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html">課程介紹</a></li>
+          <li><a href="my-courses.html">我的課程</a></li>
+          <li><a href="growth-journey.html">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </div>
+      <a href="contact.html" class="btn btn--primary" style="width:100%;">預約一對一諮詢</a>
+    </aside>
+  </div>
+
+  <!-- ======================================================================
+       Main Content
+       ====================================================================== -->
+  <main>
+    <!-- Hero + Featured NLP Story Film Stage -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top">
+          <div>
+            <span class="eyebrow">Neuro-Linguistic Programming</span>
+            <h1 class="hero-title">
+              聽見語言背後的地圖，<br />
+              溫柔改寫<em>內在程式</em>的起點。
+            </h1>
+          </div>
+          <div class="hero-side">
+            <p class="lead-text">
+              在澄語學苑，神經語言程式學（NLP）不只是溝通技巧，更是一趟深度覺察、實務演練與長期自我陪伴的現代心智工藝。
+            </p>
+            <div class="btn-group">
+              <a href="courses.html" class="btn btn--primary" id="hero-explore-courses">探索 NLP 課程</a>
+              <a href="growth-journey.html" class="btn btn--outline" id="hero-growth-link">進入個案成長歷程</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cinematic Video Showcase for Future Self-Designed NLP Story Film -->
+        <div class="video-stage reveal" id="nlp-story-film-stage">
+          <div class="video-stage__media">
+            <!--
+              ================================================================
+              未來替換影片位置（Future NLP Story Video Replacement Guide）：
+              當您完成介紹 NLP 故事的專屬影片後：
+              1. 將影片存成 assets/videos/nlp-story.mp4
+              2. 將下方 <video> 標籤取消註解，並移除或隱藏 <img> 預覽圖即可在首頁直接播放。
+              ================================================================
+            -->
+            <!--
+            <video class="video-stage__poster" controls playsinline poster="assets/images/hero-film-poster.svg">
+              <source src="assets/videos/nlp-story.mp4" type="video/mp4" />
+            </video>
+            -->
+            <img
+              src="assets/images/hero-film-poster.svg"
+              alt="NLP 品牌故事短片主視覺預覽封面"
+              class="video-stage__poster"
+            />
+
+            <div class="video-stage__overlay">
+              <div class="video-stage__meta">
+                <span class="video-stage__tag">FEATURED FILM · 品牌原創故事影片專區</span>
+                <span>04:30 · 支援未來替換 MP4 / YouTube 嵌入</span>
+              </div>
+
+              <div class="video-stage__center">
+                <button
+                  type="button"
+                  class="play-btn"
+                  id="hero-play-btn"
+                  aria-label="播放 NLP 故事介紹影片預覽劇院"
+                >
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M8 5.14v14l11-7-11-7z" />
+                  </svg>
+                </button>
+                <div class="video-stage__caption">
+                  <h2 id="video-stage-title">我們說出口的語言，正在悄悄雕刻大腦的地圖</h2>
+                  <p id="video-stage-subtitle">第一章 00:00 — 探索神經語言程式學如何從一句提問開始，解開內在慣性。</p>
+                </div>
+              </div>
+
+              <div class="video-stage__meta">
+                <span>點擊播放按鈕，可開啟劇院模式或直接載入本機影片搶先預覽排版效果</span>
+                <span>LUMINA ORIGINAL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Chapter Timeline Selector -->
+          <div class="video-chapters" role="tablist" aria-label="NLP 故事影片章節預覽">
+            <button type="button" class="video-chapter-btn is-active" role="tab" aria-selected="true" id="chapter-btn-1">
+              <span class="video-chapter-btn__time">01 · 00:00</span>
+              <span class="video-chapter-btn__title">起源：語言如何形塑感知</span>
+              <span class="video-chapter-btn__desc">為何同樣的事件，在不同人心中留下截然不同的記憶？</span>
+            </button>
+            <button type="button" class="video-chapter-btn" role="tab" aria-selected="false" id="chapter-btn-2">
+              <span class="video-chapter-btn__time">02 · 01:45</span>
+              <span class="video-chapter-btn__title">覺察：讀懂潛意識的微線索</span>
+              <span class="video-chapter-btn__desc">認識表象系統、次感元與心錨，重新安頓內在狀態。</span>
+            </button>
+            <button type="button" class="video-chapter-btn" role="tab" aria-selected="false" id="chapter-btn-3">
+              <span class="video-chapter-btn__time">03 · 03:20</span>
+              <span class="video-chapter-btn__title">轉化：走入真實個案的陪伴現場</span>
+              <span class="video-chapter-btn__desc">看見每一次溫柔提問，如何陪伴人們找到自己的答案。</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Pillars of NLP -->
+    <section class="section section--sand">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">The Three Pillars</span>
+            <h2 class="section-title">什麼是神經語言程式學（NLP）？</h2>
+            <p class="lead-text">
+              NLP 研究人類大腦運作、語言結構與行為慣性之間的精微連結。當我們學會覺察這三個維度，便擁有溫柔調整生命軌跡的能力。
+            </p>
+          </div>
+          <a href="brand-story.html" class="btn btn--outline">閱讀我們的品牌故事</a>
+        </div>
+
+        <div class="grid-3">
+          <article class="card reveal">
+            <div class="card__num">01</div>
+            <h3 class="card__title">神經 · Neuro</h3>
+            <p class="card__body">
+              我們透過視覺、聽覺、觸覺、嗅覺與味覺接收世界，並在大腦中編碼成獨特的內在經驗。理解感官運作，是解開情緒反應的第一把鑰匙。
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card__num">02</div>
+            <h3 class="card__title">語言 · Linguistic</h3>
+            <p class="card__body">
+              無論是與他人對話，或深夜裡對自己說的那句內在獨白，語言都為經驗賦予意義。精準而溫柔的提問，能鬆動深層的限制性信念。
+            </p>
+          </article>
+          <article class="card reveal">
+            <div class="card__num">03</div>
+            <h3 class="card__title">程式學 · Programming</h3>
+            <p class="card__body">
+              過往習得的反應模式如同自動執行的慣性程式。透過實證且具結構的引導步驟，我們得以重塑思維路徑，創造更自由的選擇。
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Site Pathways Directory (Connecting All 6 Subpages) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-header__copy">
+            <span class="eyebrow">Explore Lumina</span>
+            <h2 class="section-title">專為學習者與個案實踐者設計的六大空間</h2>
+            <p class="lead-text">
+              從認識品牌初心、系統化學習課程，到視覺化追蹤每一次做個案的成長軌跡，所有旅程在此完整串聯。
+            </p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <a href="brand-story.html" class="pathway-card reveal">
+            <div>
+              <div class="pathway-card__meta">
+                <span>01 · Brand Story</span>
+                <span class="pathway-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>品牌故事</h3>
+              <p>認識澄語學苑的誕生初心、核心倫理哲學，以及我們如何將 NLP 帶入現代人的真實生活。</p>
+            </div>
+          </a>
+
+          <a href="courses.html" class="pathway-card reveal">
+            <div>
+              <div class="pathway-card__meta">
+                <span>02 · Curriculum</span>
+                <span class="pathway-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>課程介紹</h3>
+              <p>從覺察入門、國際認證執行師到個案引導督導工作坊，依您的階段規劃清晰學習藍圖。</p>
+            </div>
+          </a>
+
+          <a href="my-courses.html" class="pathway-card reveal">
+            <div>
+              <div class="pathway-card__meta">
+                <span>03 · Learning Hub</span>
+                <span class="pathway-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>我的課程</h3>
+              <p>專屬個人學習進度空間，隨時勾選完成單元、查看近期共學團練時間與複習筆記。</p>
+            </div>
+          </a>
+
+          <a href="growth-journey.html" class="pathway-card reveal">
+            <div>
+              <div class="pathway-card__meta">
+                <span>04 · Visual Case Log</span>
+                <span class="pathway-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>我的成長歷程</h3>
+              <p>專為個案實作打造的可視覺化紀錄工具：追蹤每次個案狀態轉變、技巧分佈與自我覺察。</p>
+            </div>
+          </a>
+
+          <a href="articles.html" class="pathway-card reveal">
+            <div>
+              <div class="pathway-card__meta">
+                <span>05 · Editorial Journal</span>
+                <span class="pathway-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>訂閱文章專區</h3>
+              <p>精選潛意識語言解析、個案現場隨筆與日常覺察練習，並提供每雙週深度電子報訂閱。</p>
+            </div>
+          </a>
+
+          <a href="contact.html" class="pathway-card reveal">
+            <div>
+              <div class="pathway-card__meta">
+                <span>06 · Connect</span>
+                <span class="pathway-card__arrow" aria-hidden="true">↗</span>
+              </div>
+              <h3>聯繫我們</h3>
+              <p>預約一對一課程諮詢、個案初談或企業溝通內訓合作，歡迎留下您的想法與提問。</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature Spotlight: Visual Growth Journey -->
+    <section class="section section--sand">
+      <div class="container">
+        <div class="editorial-split">
+          <div class="reveal">
+            <span class="eyebrow">Case Practice Visualization</span>
+            <h2 class="section-title">讓每一次陪伴個案的細微進步，都被清晰看見</h2>
+            <p class="lead-text" style="margin-bottom:20px;">
+              成為一位成熟的 NLP 引導者，來自每一次真實晤談後的沉澱與反思。在「我的成長歷程」分頁中，您可以匿名記錄每一場個案的狀態轉變、運用的 NLP 技巧與個人覺察。
+            </p>
+            <p style="color:var(--ink-secondary); margin-bottom:28px;">
+              系統將自動繪製狀態提升折線圖與技巧光譜分佈，所有紀錄皆保存在您的瀏覽器中並支援 JSON 匯出備份，陪伴您累積看得見的專業底氣。
+            </p>
+            <a href="growth-journey.html" class="btn btn--ochre">立即體驗視覺化個案紀錄</a>
+          </div>
+          <div class="editorial-media reveal">
+            <img src="assets/images/courses-art.svg" alt="神經語言路徑與個案成長視覺意象圖" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Invitation -->
+    <section class="section">
+      <div class="container">
+        <div class="subscribe-box reveal">
+          <div>
+            <span class="eyebrow" style="color:#E2A97E;">Lumina Dispatch</span>
+            <h2 class="section-title" style="margin-bottom:14px;">每雙週一封，寫給內在覺察者的溫柔書信</h2>
+            <p>
+              訂閱澄語學苑文章專區，搶先接收未來 NLP 故事影片上線通知、真實個案拆解筆記與限額練習工作坊資訊。
+            </p>
+          </div>
+          <form class="form-grid" data-subscribe-form id="home-subscribe-form">
+            <div class="form-field form-field--full">
+              <label for="home-sub-email" class="form-label">電子信箱</label>
+              <input type="email" id="home-sub-email" class="form-input" placeholder="you@example.com" required />
+            </div>
+            <div class="form-field form-field--full">
+              <button type="submit" class="btn btn--ochre" style="width:100%;">免費訂閱專欄文章</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Video Theater Modal (Ready for Future NLP Story Video)
+       ====================================================================== -->
+  <div class="modal" id="video-theater-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="theater-chapter-title">
+    <div class="modal__backdrop"></div>
+    <div class="modal__dialog modal__dialog--dark">
+      <div class="modal__header">
+        <div>
+          <span class="eyebrow" style="color:#E2A97E; margin-bottom:6px;">NLP Story Film Theater</span>
+          <h2 id="theater-chapter-title" style="font-size:1.5rem;">我們說出口的語言，正在悄悄雕刻大腦的地圖</h2>
+        </div>
+        <button type="button" class="modal__close" data-modal-close aria-label="關閉影片劇院">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M18 6L6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Native Video Element (Activated automatically when user tests a local file or attaches assets/videos/nlp-story.mp4) -->
+      <video id="theater-video-player" controls playsinline style="display:none; width:100%; border-radius:12px; background:#0B100E; margin-bottom:18px;"></video>
+
+      <!-- Storyboard Preview Stage before final video is uploaded -->
+      <div id="theater-placeholder" style="position:relative; border-radius:12px; overflow:hidden; border:1px solid hsla(42,27%,94%,0.14); margin-bottom:22px;">
+        <img src="assets/images/hero-film-poster.svg" alt="影片預留劇院畫面" style="width:100%; aspect-ratio:16/9; object-fit:cover; opacity:0.65;" />
+        <div style="position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:28px; background:radial-gradient(circle, hsla(160,19%,10%,0.35) 0%, hsla(160,19%,10%,0.85) 100%);">
+          <p style="font-family:var(--font-serif); font-size:1.35rem; color:var(--ink-on-dark); margin-bottom:10px;">
+            專屬 NLP 故事影片・預留放映廳
+          </p>
+          <p style="max-width:48ch; font-size:0.92rem; color:var(--ink-on-dark-muted); margin-bottom:22px;">
+            未來您設計好介紹 NLP 故事的影片後，只需將檔案放入 <code style="color:#E2A97E;">assets/videos/nlp-story.mp4</code> 即可上線播放。現在您也可以直接選擇電腦中的測試影片，立即預覽實際放映效果！
+          </p>
+          <label for="preview-local-video-input" class="btn btn--ochre btn--sm" style="cursor:pointer;">
+            選擇本機影片檔搶先試播
+          </label>
+          <input type="file" id="preview-local-video-input" accept="video/mp4,video/webm,video/quicktime" style="display:none;" />
+        </div>
+      </div>
+
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px; font-size:0.86rem; color:var(--ink-on-dark-muted);">
+        <span>支援 MP4 / WebM 檔案，亦可輕鬆切換為 YouTube 或 Vimeo 嵌入播放器。</span>
+        <a href="brand-story.html" style="color:#E2A97E; text-decoration:underline;">前往閱讀完整品牌故事 →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       Site Footer
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo__mark" style="background-color:var(--accent-ochre);" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name" style="color:var(--ink-on-dark);">澄語學苑</span>
+              <span class="brand-logo__sub">LUMINA NLP</span>
+            </span>
+          </a>
+          <p>
+            專注於神經語言程式學（NLP）教育、溫柔的個案實務陪伴，以及陪伴每位引導者看見自我蛻變的現代心智空間。
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>探索學苑</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="brand-story.html">品牌故事</a></li>
+            <li><a href="courses.html">課程介紹</a></li>
+            <li><a href="articles.html">訂閱文章專區</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>學員空間</h4>
+          <ul class="footer-links">
+            <li><a href="my-courses.html">我的課程</a></li>
+            <li><a href="growth-journey.html">我的成長歷程</a></li>
+            <li><a href="contact.html">預約諮詢與聯繫</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>聯繫資訊</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@luminanlp.tw">hello@luminanlp.tw</a></li>
+            <li><a href="contact.html">台北市大安區・預約制工作室</a></li>
+            <li><a href="contact.html">週二至週日 10:00 – 20:00</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 澄語學苑 LUMINA NLP. All rights reserved.</span>
+        <span>以溫柔與覺察，重新繪製生命的內在地圖。</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

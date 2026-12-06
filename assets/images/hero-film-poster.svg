@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-label="NLP 故事影片視覺封面">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17221E"/>
+      <stop offset="52%" stop-color="#1E3029"/>
+      <stop offset="100%" stop-color="#111815"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="68%" cy="32%" r="58%">
+      <stop offset="0%" stop-color="#D99B66" stop-opacity="0.34"/>
+      <stop offset="45%" stop-color="#B86B43" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#17221E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sageGlow" cx="24%" cy="76%" r="50%">
+      <stop offset="0%" stop-color="#4A7A68" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#141D1A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7EFE4" stop-opacity="0.13"/>
+      <stop offset="65%" stop-color="#D99B66" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F7EFE4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D8B08C" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#D8B08C" stop-opacity="0.65"/>
+      <stop offset="65%" stop-color="#F3E7D8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#D8B08C" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.72" numOctaves="3" stitchTiles="stitch" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="grayNoise"/>
+      <feComponentTransfer in="grayNoise" result="softNoise">
+        <feFuncA type="linear" slope="0.055"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <!-- Base atmospheric canvas -->
+  <rect width="1600" height="900" fill="url(#bgGrad)"/>
+  <rect width="1600" height="900" fill="url(#sunGlow)"/>
+  <rect width="1600" height="900" fill="url(#sageGlow)"/>
+
+  <!-- Architectural sunlight shafts -->
+  <polygon points="880,0 1240,0 780,900 420,900" fill="url(#beam)"/>
+  <polygon points="1280,0 1480,0 1090,900 880,900" fill="url(#beam)" opacity="0.65"/>
+
+  <!-- Symbolic concentric ripples representing inner perception & resonance -->
+  <g fill="none" stroke="#E8DFD1">
+    <circle cx="800" cy="450" r="145" stroke-opacity="0.22" stroke-width="1.2"/>
+    <circle cx="800" cy="450" r="235" stroke-opacity="0.14" stroke-width="1"/>
+    <circle cx="800" cy="450" r="340" stroke-opacity="0.09" stroke-width="1" stroke-dasharray="4 10"/>
+    <circle cx="800" cy="450" r="465" stroke-opacity="0.06" stroke-width="1"/>
+  </g>
+
+  <!-- Flowing organic neuro-linguistic waveforms -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M -40 540 C 260 410, 480 640, 800 450 C 1120 260, 1340 490, 1640 350"
+          stroke="url(#goldLine)" stroke-width="2" opacity="0.85"/>
+    <path d="M -40 595 C 290 480, 520 695, 800 475 C 1090 250, 1320 435, 1640 300"
+          stroke="#7FA999" stroke-width="1.35" stroke-opacity="0.34"/>
+    <path d="M -40 490 C 240 355, 495 570, 800 425 C 1110 278, 1350 535, 1640 410"
+          stroke="#E8DFD1" stroke-width="1" stroke-opacity="0.2"/>
+  </g>
+
+  <!-- Subtle node points along the language pathway -->
+  <g>
+    <circle cx="382" cy="520" r="4" fill="#D8B08C" opacity="0.72"/>
+    <circle cx="382" cy="520" r="12" fill="none" stroke="#D8B08C" stroke-opacity="0.28"/>
+    <circle cx="1192" cy="376" r="4.5" fill="#F3E7D8" opacity="0.78"/>
+    <circle cx="1192" cy="376" r="14" fill="none" stroke="#F3E7D8" stroke-opacity="0.24"/>
+    <circle cx="1015" cy="356" r="3" fill="#7FA999" opacity="0.68"/>
+    <circle cx="576" cy="532" r="3" fill="#7FA999" opacity="0.6"/>
+  </g>
+
+  <!-- Fine cinematic framing hairline -->
+  <rect x="44" y="44" width="1512" height="812" fill="none" stroke="#F5F2EB" stroke-opacity="0.09" stroke-width="1"/>
+  <path d="M 44 92 L 44 44 L 92 44 M 1508 44 L 1556 44 L 1556 92 M 44 808 L 44 856 L 92 856 M 1508 856 L 1556 856 L 1556 808"
+        fill="none" stroke="#D8B08C" stroke-opacity="0.45" stroke-width="1.5"/>
+
+  <!-- Subtle film grain overlay -->
+  <rect width="1600" height="900" filter="url(#paperGrain)"/>
+</svg>

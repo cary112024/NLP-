@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的課程｜澄語學苑 · LUMINA NLP</title>
+  <meta name="description" content="查看您的個人 NLP 課程學習進度、勾選已完成單元、掌握即將到來的團練時段與實作指引。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo" aria-label="澄語學苑 LUMINA NLP 首頁">
+        <span class="brand-logo__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="8" />
+            <path d="M12 4a8 8 0 0 1 0 16" stroke-dasharray="2 3" />
+            <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__name">澄語學苑</span>
+          <span class="brand-logo__sub">LUMINA NLP</span>
+        </span>
+      </a>
+
+      <nav aria-label="主導覽列">
+        <ul class="nav-links">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html">課程介紹</a></li>
+          <li><a href="my-courses.html" class="is-active" aria-current="page">我的課程</a></li>
+          <li><a href="growth-journey.html">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </nav>
+
+      <button type="button" class="nav-toggle" id="nav-toggle-btn" aria-label="開啟行動版選單" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <line x1="3" y1="7" x2="21" y2="7" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="17" x2="21" y2="17" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop"></div>
+    <aside class="mobile-drawer__panel" aria-label="行動版主導覽">
+      <div>
+        <div class="mobile-drawer__top">
+          <span class="brand-logo__name">澄語學苑 · LUMINA</span>
+          <button type="button" class="modal__close" id="drawer-close-btn" aria-label="關閉選單">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+        <ul class="mobile-nav-list">
+          <li><a href="index.html">首頁</a></li>
+          <li><a href="brand-story.html">品牌故事</a></li>
+          <li><a href="courses.html">課程介紹</a></li>
+          <li><a href="my-courses.html" class="is-active">我的課程</a></li>
+          <li><a href="growth-journey.html">我的成長歷程</a></li>
+          <li><a href="articles.html">訂閱文章專區</a></li>
+          <li><a href="contact.html">聯繫我們</a></li>
+        </ul>
+      </div>
+      <a href="contact.html" class="btn btn--primary" style="width:100%;">預約一對一諮詢</a>
+    </aside>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <span class="eyebrow">My Learning Sanctuary</span>
+          <h1 class="display-title">我的課程與學習進度</h1>
+        </div>
+        <div class="page-hero__aside">
+          <div class="btn-group">
+            <a href="courses.html" class="btn btn--outline btn--sm">探索更多課程</a>
+            <a href="growth-journey.html" class="btn btn--primary btn--sm">記錄今日個案實作</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Learning Summary Metrics -->
+        <div class="grid-3" style="margin-bottom:36px;">
+          <div class="kpi-card">
+            <div class="kpi-card__label">進行中的課程</div>
+            <div class="kpi-card__value" id="mc-total-courses">2</div>
+            <div class="kpi-card__sub">可由「課程介紹」隨時加入</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">整體平均完成率</div>
+            <div class="kpi-card__value" id="mc-avg-progress">50%</div>
+            <div class="kpi-card__sub">勾選下方單元將即時更新進度</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-card__label">累計完成單元</div>
+            <div class="kpi-card__value" id="mc-completed-lessons">5 / 10</div>
+            <div class="kpi-card__sub">學習狀態自動保存於此裝置</div>
+          </div>
+        </div>
+
+        <!-- Dynamic Enrolled Courses List -->
+        <div id="my-courses-container" style="display:flex; flex-direction:column; gap:24px;"></div>
+      </div>
+    </section>
+
+    <!-- Practice Reminder Banner -->
+    <section class="section section--sand">
+      <div class="container">
+        <div class="editorial-split">
+          <div>
+            <span class="eyebrow">From Theory to Practice</span>
+            <h2 class="section-title">上完課，下一步是走進真實的練習現場</h2>
+            <p class="lead-text" style="margin-bottom:24px;">
+              每一次與夥伴或案主完成 NLP 練習，別忘了前往「我的成長歷程」寫下當下的觀察與狀態變化，讓學習軌跡轉化為可視覺化的專業累積。
+            </p>
+            <a href="growth-journey.html" class="btn btn--ochre">前往我的成長歷程</a>
+          </div>
+          <div class="card">
+            <h3 class="card__title" style="margin-bottom:14px;">本月共學與團練行事曆</h3>
+            <ul class="course-card__list" style="margin-top:0;">
+              <li><strong>12/19（六）14:00</strong> — 次感元與心錨兩人實作團練（台北大安教室）</li>
+              <li><strong>12/23（三）19:30</strong> — 米爾頓語調與隱喻線上共讀會（Zoom）</li>
+              <li><strong>12/27（日）10:00</strong> — 十二月個案督導與提問研討會（實體＋直播）</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <span class="brand-logo__mark" style="background-color:var(--accent-ochre);" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="2.5" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="brand-logo__text">
+              <span class="brand-logo__name" style="color:var(--ink-on-dark);">澄語學苑</span>
+              <span class="brand-logo__sub">LUMINA NLP</span>
+            </span>
+          </a>
+          <p>專注於神經語言程式學（NLP）教育、溫柔的個案實務陪伴，以及陪伴每位引導者看見自我蛻變的現代心智空間。</p>
+        </div>
+        <div class="footer-col">
+          <h4>探索學苑</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">首頁</a></li>
+            <li><a href="brand-story.html">品牌故事</a></li>
+            <li><a href="courses.html">課程介紹</a></li>
+            <li><a href="articles.html">訂閱文章專區</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>學員空間</h4>
+          <ul class="footer-links">
+            <li><a href="my-courses.html">我的課程</a></li>
+            <li><a href="growth-journey.html">我的成長歷程</a></li>
+            <li><a href="contact.html">預約諮詢與聯繫</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>聯繫資訊</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:hello@luminanlp.tw">hello@luminanlp.tw</a></li>
+            <li><a href="contact.html">台北市大安區・預約制工作室</a></li>
+            <li><a href="contact.html">週二至週日 10:00 – 20:00</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 澄語學苑 LUMINA NLP. All rights reserved.</span>
+        <span>以溫柔與覺察，重新繪製生命的內在地圖。</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
